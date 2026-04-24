@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+*.user
+
+# Build output
+bin/
+obj/
+
+# Zip files
+*.zip
+
+# Secrets
+appsettings.json

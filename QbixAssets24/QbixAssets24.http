@@ -1,0 +1,6 @@
+@QbixAssets24_HostAddress = http://localhost:5199
+
+GET {{QbixAssets24_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
